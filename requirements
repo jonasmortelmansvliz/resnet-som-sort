@@ -1,0 +1,8 @@
+# resnet_som_sort.py
+# Install with:  pip install -r requirements.txt
+# Used at VLIZ with: numpy 2.4.4, pillow 12.2.0, scikit-learn 1.9.0, keras 3.15.1, torch 2.14.1 (Python 3.14)
+numpy>=1.24
+pillow>=9.0
+scikit-learn>=1.2
+keras>=3.0
+torch>=2.1          # Keras backend; tensorflow or jax also work instead of torch
